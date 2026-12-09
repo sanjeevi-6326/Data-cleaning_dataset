@@ -1,0 +1,10 @@
+order_id,name,city,order_date,amount,qty
+1001,Asha Kumar,Chennai,2026-01-05,1200.0,2
+1002,Ravi Shankar,Bengaluru,2026-01-20,450.0,1
+1003,Meena Iyer,Chennai,2026-02-02,2300.0,3
+1004,John Dsouza,Mumbai,2026-03-01,990.0,1
+1005,Priya Nair,Bengaluru,2026-03-09,3100.0,0
+1008,Kumar Raj,Unknown,2026-03-15,620.0,2
+1010,Meena Iyer,Chennai,2026-03-14,150.0,0
+1011,John Dsouza,Mumbai,2026-03-22,990.0,2
+1012,Sana Khan,Delhi,2026-03-25,990.0,1
